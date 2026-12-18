@@ -1,5 +1,5 @@
 /* Service Worker — แคชเฉพาะไฟล์ของเปลือกแอป (ข้อมูลจริงมาจาก Apps Script เสมอ) */
-const VERSION = 'sa-hub-v1';
+const VERSION = 'sa-hub-v2';
 const SHELL = ['./', 'index.html', 'config.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 
