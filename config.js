@@ -1,0 +1,5 @@
+/* ตั้งค่าแอป — แก้เฉพาะไฟล์นี้ */
+window.APP_CONFIG = {
+  // วาง URL ของ Web App ที่ Deploy จาก Apps Script (ลงท้ายด้วย /exec)
+  url: ''
+};
